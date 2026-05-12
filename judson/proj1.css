@@ -1,0 +1,12 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 20px;
+    padding: 20px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+:-moz-any-link {
+    color: blue;
+    text-decoration: none;
+}

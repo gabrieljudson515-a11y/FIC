@@ -1,0 +1,119 @@
+/* Reset e Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #1a1a2e;
+    color: white;
+}
+
+/* Navegação */
+header {
+    background-color: #16213e;
+    padding: 1.5rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: #4db8ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a.active {
+    color: white;
+    border-bottom: 2px solid #4db8ff;
+}
+
+/* Conteúdo Sobre */
+.sobre-container {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.perfil {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+/* Simulação de foto de perfil */
+.foto-placeholder {
+    width: 250px;
+    height: 250px;
+    background: linear-gradient(45deg, #4db8ff, #16213e);
+    border-radius: 20px;
+    flex-shrink: 0;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.texto-sobre h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #4db8ff;
+}
+
+.texto-sobre p {
+    margin-bottom: 15px;
+    line-height: 1.8;
+    color: #cfcfda;
+}
+
+/* Seção de Habilidades */
+.habilidades {
+    text-align: center;
+}
+
+.habilidades h2 {
+    margin-bottom: 30px;
+}
+
+.tags-habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.tags-habilidades span {
+    background-color: #16213e;
+    border: 1px solid #4db8ff;
+    padding: 10px 20px;
+    border-radius: 50px;
+    color: #4db8ff;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.tags-habilidades span:hover {
+    background-color: #4db8ff;
+    color: #1a1a2e;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 0;
+    opacity: 0.5;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 768px) {
+    .perfil {
+        flex-direction: column;
+        text-align: center;
+    }
+}

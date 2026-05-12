@@ -1,0 +1,72 @@
+/* Configuração Geral */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* O Cartão */
+.card {
+    background-color: white;
+    width: 320px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Efeito de flutuar ao passar o mouse */
+}
+
+/* Imagem de Perfil */
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; /* Faz a imagem ficar circular */
+    border: 4px solid #6c63ff;
+    margin-bottom: 15px;
+}
+
+/* Textos */
+h1 {
+    margin: 10px 0;
+    color: #333;
+}
+
+.title {
+    color: #6c63ff;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Links e Botão */
+.social-links {
+    margin: 20px 0;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #555;
+    margin: 0 10px;
+    font-size: 0.9rem;
+}
+
+button {
+    background-color: #6c63ff;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #5751d9;
+}

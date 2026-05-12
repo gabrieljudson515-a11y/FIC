@@ -1,0 +1,120 @@
+/* Reset e Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #1a1a2e;
+    color: white;
+    min-height: 100vh;
+}
+
+/* Navegação (Padronizada) */
+header {
+    background-color: #16213e;
+    padding: 1.5rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: #4db8ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a.active {
+    color: white;
+    border-bottom: 2px solid #4db8ff;
+}
+
+/* Layout do Conteúdo */
+.contato-container {
+    max-width: 600px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.intro h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    color: #a2a2ba;
+}
+
+/* Formulário */
+.formulario-section {
+    background-color: #16213e;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.campo {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    margin-bottom: 8px;
+    color: #4db8ff;
+    font-size: 0.9rem;
+}
+
+.campo input, 
+.campo textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #2e2e4d;
+    background-color: #1a1a2e;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+.campo input:focus, 
+.campo textarea:focus {
+    border-color: #4db8ff;
+}
+
+/* Botão Enviar */
+.btn-enviar {
+    width: 100%;
+    padding: 15px;
+    background-color: #4db8ff;
+    color: #1a1a2e;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #37a1e6;
+    transform: translateY(-2px);
+}
+
+footer {
+    text-align: center;
+    padding: 40px 0;
+    opacity: 0.5;
+}
